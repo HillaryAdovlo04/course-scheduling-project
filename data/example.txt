@@ -1,0 +1,7 @@
+# course_id, professor, [student ids]
+C1, Prof_A, [s1, s2]
+C2, Prof_B, [s3, s5]
+C3, Prof_C, [s3, s4]
+C4, Prof_D, [s1, s6]
+C5, Prof_E, [s5, s6]
+C6, Prof_F, [s2, s4]
